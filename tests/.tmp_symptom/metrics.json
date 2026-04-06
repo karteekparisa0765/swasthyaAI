@@ -1,0 +1,37 @@
+{
+  "rows": 20,
+  "train_size": 16,
+  "test_size": 4,
+  "accuracy": 1.0,
+  "classes": [
+    "Flu",
+    "Migraine"
+  ],
+  "classification_report": {
+    "Flu": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "Migraine": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4.0
+    }
+  }
+}

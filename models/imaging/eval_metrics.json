@@ -1,0 +1,6 @@
+{
+  "checkpoint": "models/imaging/best_model.pt",
+  "data_dir": "dataset_combined",
+  "samples": 8585,
+  "accuracy": 0.9568
+}

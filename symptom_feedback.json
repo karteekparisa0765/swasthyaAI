@@ -1,0 +1,25 @@
+{
+  "entries": [
+    {
+      "symptom": "ankle numbness",
+      "disease": "Peripheral Neuropathy",
+      "treatment": "Neurology consult and glucose control.",
+      "created_at": "2026-03-08T19:26:42.376676+00:00",
+      "updated_at": "2026-03-08T20:15:13.609995+00:00"
+    },
+    {
+      "symptom": "temporary tingling hand",
+      "disease": "TemporaryCondition",
+      "treatment": "Observe and consult physician",
+      "created_at": "2026-03-08T19:40:43.699613+00:00",
+      "updated_at": "2026-03-08T20:15:13.646367+00:00"
+    },
+    {
+      "symptom": "mobility affecting",
+      "disease": "brain stroke",
+      "treatment": "get surgery",
+      "created_at": "2026-03-08T19:42:21.145092+00:00",
+      "updated_at": "2026-03-08T19:42:21.145092+00:00"
+    }
+  ]
+}
